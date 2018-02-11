@@ -50,4 +50,4 @@ accepted and the issue will be immediately closed.<br>
 &nbsp;5.4 [Report-Player-Abuse Rules and Violation Reports](https://github.com/PinoyLifeCraft/Report-Player-Abuse-Forums/issues/5).<br>
 
 ## Staff Managers
-Yet to be implemented
+On Progress
