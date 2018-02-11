@@ -1,0 +1,53 @@
+# **Welcome**
+Welcome to the home for the Index/Wiki of PLC forums. The place where we keep as much as information we can to keep you and everyone updated.
+
+This page's purpose is intended to be for referencing information and is available for everyone that needs help and more understanding.
+
+
+**`WARNING: This page is new as well as the other pages, which means the information we have listed for now are new and are probably insufficient.`**
+
+***
+> ### **Table of Contents**
+-Not yet implemented-
+***
+
+## **Rules and Guidelines**
+A demonstrative set of many laws and guidelines, mostly active for the purpose of minimizing negative actions, may it be positive or negative. They are absolute and as much as possible avoid breaking the rules to ensure clean and understandable content.
+
+Please report any troublemakers, trolls or any offenders that you see in the forum. The forum managers will take immediate actions to stop an act of trouble or vandalizing.
+
+## Rules and Links
+
+1. **Suggestions Rules and Violation Reports**<br>
+&nbsp;1.1 A category where you suggests to add new element or remove an old element that you think is or isn't deserving to stay in the server.<br>
+&nbsp;1.2 An issue where you report violators of the rules in the Suggestions Rules section.<br>
+&nbsp;1.3 Any issues that are not related to "Suggestions Rules and Violation Reports" category are going to be closed instantly.<br>
+&nbsp;1.4 [Suggestions Rules and Violation Reports](https://github.com/PinoyLifeCraft/Suggestions-Forums/issues/4).<br>
+
+2. **Bugs and Errors Rules and Violation Reports**<br>
+&nbsp;2.1 A category where you report bugs and errors, things that are not supposed to happen in the server.<br>
+&nbsp;2.2 An issue where you report violators of the rules in the Bugs and Errors section.
+&nbsp;2.3 Reporting on "Bugs and Errors just because you died, lost your items and auto clear lag removed them" won't be 
+accepted and the issue will be immediately closed.<br>
+&nbsp;2.4 In reporting about a bug, please give clear proof.<br>
+&nbsp;2.5 [Bugs and Errors Rules and Violation Reports](https://github.com/PinoyLifeCraft/Bugs-and-Errors-Forums/issues/2).
+
+3. **Off-Topic Rules and Violation Reports**<br>
+&nbsp;3.1 A category where you make Off-Topic subjects relevant.<br>
+&nbsp;3.2 An issue where you report violators of the rules in the Off-Topic section.<br>
+&nbsp;3.3 Do not create an issue regarding a staff application in this section just because staff applications does not fit in the other categories. It's also prohibited to create an issue regarding a staff application in other categories.<br>
+&nbsp;3.4 [Off-Topic Rules and Violation Reports](https://github.com/PinoyLifeCraft/Off-Topic-Forums/issues/1).
+
+4. **General Rules and Violation Reports**<br>
+&nbsp;4.1 A category where you create issues about topics in general.<br>
+&nbsp;4.2 An issue where you report violators of the rules in the General Rules section.<br>
+&nbsp;4.3 [General Rules and Violation Reports](https://github.com/PinoyLifeCraft/General-Forums/issues/1).
+
+5. **Report-Player-Abuse Rules and Violation Reports**<br>
+&nbsp;5.1 A category where you create issues about Report Players for cheating, abusing exploits, harassment and other rule violations against the rules for the server.<br>
+&nbsp;5.2 An issue where you report violators of the rules in the Report-Player-Abuse Rules and Violation section.<br>
+&nbsp;5.3 Do not confuse the Rules and Violation Reports in other sections with this category. This category's purpose is for reporting players in game meanwhile Rules and Violation Reports are for reporting players that broke the Rules of the PLC Forums.<br>
+&nbsp;5.4 [Report-Player-Abuse Rules and Violation Reports](https://github.com/PinoyLifeCraft/Report-Player-Abuse-Forums/issues/5).<br>
+
+## Staff Managers
+Yet to be implemented
