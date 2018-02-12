@@ -19,7 +19,7 @@ Please report any troublemakers, trolls or any offenders that you see in the for
 ## Rules and Links
 
 1. **Suggestions Rules and Violation Reports**<br>
-&nbsp;1.1 A category where you suggests to add new element or remove an old element that you think is or isn't deserving to stay in the server.<br>
+&nbsp;1.1 A category where you suggest adding new element or removing an old element that you think is or isn't deserving to stay in the server.<br>
 &nbsp;1.2 An issue where you report violators of the rules in the Suggestions Rules section.<br>
 &nbsp;1.3 Any issues that are not related to "Suggestions Rules and Violation Reports" category are going to be closed instantly.<br>
 &nbsp;1.4 [Suggestions Rules and Violation Reports](https://github.com/PinoyLifeCraft/Suggestions-Forums/issues/4).<br>
@@ -49,5 +49,15 @@ accepted and the issue will be immediately closed.<br>
 &nbsp;5.3 Do not confuse the Rules and Violation Reports in other sections with this category. This category's purpose is for reporting players in game meanwhile Rules and Violation Reports are for reporting players that broke the Rules of the PLC Forums.<br>
 &nbsp;5.4 [Report-Player-Abuse Rules and Violation Reports](https://github.com/PinoyLifeCraft/Report-Player-Abuse-Forums/issues/5).<br>
 
-## Staff Managers
-On Progress
+### Creating an Issue
+These rules aren't absolute but as much as possible, obey them. They will guide you and might help you in creating your issues and possible avoid punishments.
+
+**Avoid creating duplicates**<br>
+Before creating an issue, search for the topic that you are going to discuss if it exists somewhere in the forum. If it does exist in at least one, see if the topic is concluded in some way. If it is concluded but there's still a problem, you can create one but if it is on the progress in being fixed. There's no need on creating a duplicated topic.
+
+If you made a mistake in a certain issue by putting in the wrong information, revise or edit the content of the issue that you are planning to change instead of creating a duplicate that will spam the forum.
+
+As well as creating an issue to flame others due of personal distaste is prohibited.
+
+## Forum Managers
+Forum Managers are the ones that observe and manage the forum to ensure that there will be no violators of the rules and index information for the better use, suited for the players and staff or just all people in general that's needing any help.
