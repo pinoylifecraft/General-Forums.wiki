@@ -26,7 +26,7 @@ Please report any troublemakers, trolls or any offenders that you see in the for
 
 2. **Bugs and Errors Rules and Violation Reports**<br>
 &nbsp;2.1 A category where you report bugs and errors, things that are not supposed to happen in the server.<br>
-&nbsp;2.2 An issue where you report violators of the rules in the Bugs and Errors section.
+&nbsp;2.2 An issue where you report violators of the rules in the Bugs and Errors section.<br>
 &nbsp;2.3 Reporting on "Bugs and Errors just because you died, lost your items and auto clear lag removed them" won't be 
 accepted and the issue will be immediately closed.<br>
 &nbsp;2.4 In reporting about a bug, please give clear proof.<br>
@@ -59,6 +59,8 @@ If you made a mistake in a certain issue by putting in the wrong information, re
 
 **Spamming and Flaming**<br>
 Creating an issue to flame others due of personal distaste is prohibited as well as intentionally creating empty and useless issues just to spam and mess with the forum.
+
+Creating an issue for your staff application hoping for a promotion will count as a spam and the issue will be closed immediately and the violator might possibly get a punishment.
 
 ## Forum Managers
 Forum Managers are the ones that observe and manage the forum to ensure that there will be no violators of the rules and index information for the better use, suited for the players and staff or just all people in general that's needing any help.
