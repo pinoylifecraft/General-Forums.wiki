@@ -57,7 +57,19 @@ Before creating an issue, search for the topic that you are going to discuss if 
 
 If you made a mistake in a certain issue by putting in the wrong information, revise or edit the content of the issue that you are planning to change instead of creating a duplicate that will spam the forum.
 
-As well as creating an issue to flame others due of personal distaste is prohibited.
+**Spamming and Flaming**<br>
+Creating an issue to flame others due of personal distaste is prohibited as well as intentionally creating empty and useless issues just to spam and mess with the forum.
 
 ## Forum Managers
 Forum Managers are the ones that observe and manage the forum to ensure that there will be no violators of the rules and index information for the better use, suited for the players and staff or just all people in general that's needing any help.
+
+**List of Forum Managers**
+Here's the list of our crew/forum team:
+
+[Kaoru/Kaoruuu/Kaoru_24](https://github.com/Kaoruuu)<br>
+**Github Pinoy LifeCraft Forums** > **`Head Forum Administrator`**<br>
+**Pinoy LifeCraft Servers** > **`Administrator`**<br>
+
+[Mark/athenum/ath](https://github.com/athenum)<br>
+**Github Pinoy LifeCraft Forums** > **`Head Forum Administrator`**<br>
+**Pinoy LifeCraft Servers** > **`Administrator`**<br>
