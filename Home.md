@@ -9,7 +9,7 @@ This page's purpose is intended to be for referencing information and is availab
 ***
 >  ### **Table of Contents**
 1. [Rules and Guidelines](#Rules-and-Guidelines)<br>
-1.1 [Rules and Links](#Rules-and-Links)<br>
+&nbsp;1.1 [Rules and Links](#Rules-and-Links)<br>
 &nbsp;1.2 [Suggestions Rules and Violation Reports](#Suggestions-Rules-and-Violation-Reports)<br>
 &nbsp;1.3 [Bugs and Errors Rules and Violation Reports](#Bugs-and-Errors-Rules-and-Violation-Reports)<br>
 &nbsp;1.4 [Off Topic Rules and Violation Reports](#Off-Topic-Rules-and-Violation-Reports)<br>
