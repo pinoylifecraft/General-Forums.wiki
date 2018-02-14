@@ -14,8 +14,10 @@ This page's purpose is intended to be for referencing information and is availab
 &nbsp;1.3 [Bugs and Errors Rules and Violation Reports](#Bugs-and-Errors-Rules-and-Violation-Reports)<br>
 &nbsp;1.4 [Off Topic Rules and Violation Reports](#Off-Topic-Rules-and-Violation-Reports)<br>
 &nbsp;1.5 [General Rules and Violation Reports](#General-Rules-and-Violation-Reports)<br>
-&nbsp;1.6 [Report-Player-Abuse-Rules-and-Violation-Reports](#Report-Player-Abuse-Rules-and-Violation-Reports)<br>
+&nbsp;1.6 [Report-Player-Abuse Rules and Violation Reports](#Report-Player-Abuse-Rules-and-Violation-Reports)<br>
 2. [Creating an Issue](#Creating-an-Issue)<br>
+&nbsp;2.1 [Avoid creating duplicates](#Avoid-creating-duplicates)<br>
+&nbsp;2.2 [Spamming and flaming issues](#Spamming-and-flaming-issues)<br>
 3. [Forum Managers](#Forum-Managers)<br>
 ***
 
@@ -60,12 +62,12 @@ accepted and the issue will be immediately closed.<br>
 ### <a name="Creating-an-Issue">Creating an Issue
 These rules aren't absolute but as much as possible, obey them. They will guide you and might help you in creating your issues and possible avoid punishments.
 
-**Avoid creating duplicates**<br>
+**<a name="Avoid-creating-duplicates">Avoid creating duplicates**<br>
 Before creating an issue, search for the topic that you are going to discuss if it exists somewhere in the forum. If it does exist in at least one, see if the topic is concluded in some way. If it is concluded but there's still a problem, you can create one but if it is on the progress in being fixed. There's no need on creating a duplicated topic.
 
 If you made a mistake in a certain issue by putting in the wrong information, revise or edit the content of the issue that you are planning to change instead of creating a duplicate that will spam the forum.
 
-**Spamming and Flaming**<br>
+**<a name="Spamming-and-flaming-issues">Spamming and flaming issues**<br>
 Creating an issue to flame others due of personal distaste is prohibited as well as intentionally creating empty and useless issues just to spam and mess with the forum.
 
 Creating an issue for your staff application hoping for a promotion will count as a spam and the issue will be closed immediately and the violator might possibly get a punishment.
