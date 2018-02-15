@@ -85,11 +85,11 @@ Executing this command will teleport you to your faction home with a timer. Howe
 **Show Faction Map once**<br>
 *Usage:* `/f map`
 
-**Auto Updating Faction Map** -> *`[Secondary Function]`*<br>
+**Auto Updating Faction Map** = *`[Secondary Function]`*<br>
 *Usage:* `/f map <on/off>`<br>
 *Example:* `/f map on`, `/f map off`
 
-This command shows you a map that represents 49x17 chunks, you being in the middle and and a direction compass on the top left corner of the map.
+This command shows you a map that represents 49x17 chunks, you being in the middle and and a direction compass on the top left corner of the map. In the given radius, it also shows which factions have claimed the nearby chunks. Certain symbols are represented by the map as a counterpart for the faction names below.
 
 ### <a name="Faction-Create"></a>2.9 Faction Create<br>
 *Usage:* `/f create <faction.name>`, `/f new <faction.name>`<br>
