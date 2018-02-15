@@ -12,6 +12,8 @@
 &nbsp;2.6 [Faction Leave](#Faction-Leave)<br>
 &nbsp;2.7 [Faction Home](#Faction-Home)<br>
 &nbsp;2.8 [Faction Map](#Faction-Map)<br>
+&nbsp;2.9 [Faction Create](#Faction-Create)<br>
+&nbsp;2.10 [Faction Name](#Faction-Name)<br>
 
 ***
 # **<a name="Getting-Started"></a>1. Getting Started**
@@ -95,7 +97,7 @@ This command shows you a map that represents 49x17 chunks, you being in the midd
 
 Creates a faction when executed by a player.
 
-### <a name="Faction-Name"></a>3. Faction Name<br>
+### <a name="Faction-Name"></a>2.10 Faction Name<br>
 *Usage:* `/f name <new name>`<br>
 *Example:* `/f name Dycoex2`
 
