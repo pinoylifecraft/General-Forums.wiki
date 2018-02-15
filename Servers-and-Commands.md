@@ -101,4 +101,8 @@ Creates a faction when executed by a player.
 *Usage:* `/f name <new name>`<br>
 *Example:* `/f name Dycoex2`
 
-Changes and renames your faction's name.
+Changes and renames your faction's name.<br>
+
+These characters are not accepted by the plugin in a faction name:
+`~ ! @ # $ % ^ & * ( ) - _ = + [ { ] } ; : ' | , < . > / ?`<br>
+For unknown reasons, it counts `"` and `\` as blank spaces/characters and they are completely available for faction name uses.
