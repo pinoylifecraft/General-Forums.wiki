@@ -90,6 +90,6 @@ Here's the list of our crew/forum team:
 **Github Pinoy LifeCraft Forums** > **`Forum Manager`**<br>
 **Pinoy LifeCraft Servers** > **`Enforcer/Cop`**<br>
 
-[Maria/Lumeria/Lumeria]<br>
+[Maria/Lumeria/Lumeria](https://github.com/lumeria)<br>
 **Github Pinoy LifeCraft Forums** > **`Forum Manager`**<br>
 **Pinoy LifeCraft Servers** > **`Builder`**<br>
