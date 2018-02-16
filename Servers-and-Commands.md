@@ -149,7 +149,7 @@ Sets the faction home on where you are standing.
 
 Removes the current faction home of the faction you are in.
 
-### <a name=Faction-Invite"></a>2.15 Faction Invite<br>
+### <a name="Faction-Invite"></a>2.15 Faction Invite<br>
 *Usage:* `/f invite <player.name>`<br>
 *Example:* `/f invite whosyourdaddy>`<br>
 *Permissions:* `Leader`, `Officer`
