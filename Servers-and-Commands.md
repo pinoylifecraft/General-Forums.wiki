@@ -19,6 +19,9 @@
 &nbsp;2.13 [Faction Sethome](#Faction-Sethome)<br>
 &nbsp;2.14 [Faction Unsethome](#Faction-Unsethome)<br>
 &nbsp;2.15 [Faction Invite](#Faction-Invite)<br>
+&nbsp;2.16 [Faction Kick](#Faction-Kick)<br>
+&nbsp;2.17 [Faction Title](#Faction-Title)<br>
+&nbsp;2.18 [Faction Rank](#Faction-Rank)<br>
 
 ***
 # **<a name="Getting-Started"></a>1. Getting Started**
@@ -94,7 +97,7 @@ This command will make you leave your faction. Executing this command will insta
 Executing this command will teleport you to your faction home with a timer. However, to teleport into someone's faction home, their faction has to be your faction's ally.
 
 ### <a name="Faction-Map"></a>2.8 Faction Map<br>
-**Show Faction Map once**<br>
+**Show Faction Map once** = *`[Primary Function]`*<br>
 *Usage:* `/f map`<br>
 *Permissions:* `Everyone`
 
@@ -151,7 +154,33 @@ Removes the current faction home of the faction you are in.
 
 ### <a name="Faction-Invite"></a>2.15 Faction Invite<br>
 *Usage:* `/f invite <player.name>`<br>
-*Example:* `/f invite whosyourdaddy>`<br>
+*Example:* `/f invite whosyourdaddy`<br>
 *Permissions:* `Leader`, `Officer`
 
 Gives invitation to a player, they have their choice to accept the invitation or not.
+
+### <a name="Faction-Kick"></a>2.16 Faction Kick<br>
+*Usage:* `/f kick <player.name>`<br>
+*Example:* `/f kick whosyourdaddy`<br>
+*Permissions:* `Leader`, `Officer`
+
+Kicks a player that is in your faction, kicking someone on the same footing/level or higher ranking is not possible. Leader has the choice to kick someone regardless of ranking meanwhile Officers can only kick Members.
+
+### <a name="Faction-Title"></a>2.17 Faction Title<br>
+*Usage:* `/f title <player.name> <title>`<br>
+*Example:* `/f title whosyourdaddy Democrat`<br>
+*Permissions:* `Leader, `Officer`
+
+Changes a player's title, a feature that lets you specify which player you want to give a title.
+
+### <a name="Faction-Rank"></a>2.18 Faction Rank<br>
+*Usage:* `/f rank <player.name>` = *`[Primary Function]`*<br>
+*Example:* `/f rank whosyourdaddy`
+
+The primary function of the command allows you to check the rank of a certain player written on the command executed.
+
+*Usage:* `/f rank <player.name> <rank>` = *`[Secondary Function]`*<br>
+*Example:* `/f rank whosyourdaddy officer`
+
+The secondary function of the command allows you to change the rank of a person inside your faction. Leaders have full control and access to this command but uncertain for Officers rank. As, it may or may not work with other Officers.
+
