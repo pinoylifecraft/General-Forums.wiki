@@ -251,7 +251,7 @@ Gives the player directly some of your faction money or balance. This command is
 **<a name="Faction-Money:-Player-to-Faction"></a>Faction Money: Player to Faction**<br>
 *Usage:* `/f money pf <amount> <your.username> <recipient-faction>`<br>
 *Example:* `/f money pf 100 whosyourdaddy Astrum`<br>
-*Permissions:* `Affiliated Players`
+*Permissions:* `Everyone`
 
 Gives a faction directly some of your money. Faction Money Deposit (/f money deposit) is a better command to use as the command has a lesser complex structuring. 
 
