@@ -1,46 +1,53 @@
 > ### Table of Contents
-1. [Getting Started](#Getting-Started)<br>
-&nbsp;1.1 [Register](#Register)<br>
-&nbsp;1.2 [Login](#Login)<br>
-&nbsp;1.3 [Hub](#Hub)<br>
+1. [Starting Commands](#Starting-Commands)<br>
+&nbsp;1.1 [Register Command](#Register-Command)<br>
+&nbsp;1.2 [Login Command](#Login-Command)<br>
+&nbsp;1.3 [Hub Command](#Hub-Command)<br>
 2. [Factions](#Faction-Commands)<br>
 &nbsp;2.1 [Faction Help Command](#Faction-Help-Command)<br>
-&nbsp;2.2 [Faction List](#Faction-List)<br>
-&nbsp;2.3 [Faction Info](#Faction-Info)<br>
-&nbsp;2.4 [Faction Player](#Faction-Player)<br>
-&nbsp;2.5 [Faction Join](#Faction-Join)<br>
-&nbsp;2.6 [Faction Leave](#Faction-Leave)<br>
-&nbsp;2.7 [Faction Home](#Faction-Home)<br>
-&nbsp;2.8 [Faction Map](#Faction-Map)<br>
-&nbsp;2.9 [Faction Create](#Faction-Create)<br>
-&nbsp;2.10 [Faction Name](#Faction-Name)<br>
-&nbsp;2.11 [Faction Description](#Faction-Description)<br>
-&nbsp;2.12 [Faction MOTD](#Faction-Message-of-the-Day)<br>
-&nbsp;2.13 [Faction Sethome](#Faction-Sethome)<br>
-&nbsp;2.14 [Faction Unsethome](#Faction-Unsethome)<br>
-&nbsp;2.15 [Faction Invite](#Faction-Invite)<br>
-&nbsp;2.16 [Faction Kick](#Faction-Kick)<br>
-&nbsp;2.17 [Faction Title](#Faction-Title)<br>
-&nbsp;2.18 [Faction Rank](#Faction-Rank)<br>
+&nbsp;2.2 [Faction List Command](#Faction-List)<br>
+&nbsp;2.3 [Faction Info Command](#Faction-Info)<br>
+&nbsp;2.4 [Faction Player Command](#Faction-Player)<br>
+&nbsp;2.5 [Faction Join Command](#Faction-Join)<br>
+&nbsp;2.6 [Faction Leave Command](#Faction-Leave)<br>
+&nbsp;2.7 [Faction Home Command](#Faction-Home)<br>
+&nbsp;2.8 [Faction Map Command](#Faction-Map)<br>
+&nbsp;2.9 [Faction Create Command](#Faction-Create)<br>
+&nbsp;2.10 [Faction Name Command](#Faction-Name)<br>
+&nbsp;2.11 [Faction Description Command](#Faction-Description)<br>
+&nbsp;2.12 [Faction MOTD Command](#Faction-Message-of-the-Day)<br>
+&nbsp;2.13 [Faction Sethome Command](#Faction-Sethome)<br>
+&nbsp;2.14 [Faction Unsethome Command](#Faction-Unsethome)<br>
+&nbsp;2.15 [Faction Invite Command](#Faction-Invite)<br>
+&nbsp;2.16 [Faction Kick Command](#Faction-Kick)<br>
+&nbsp;2.17 [Faction Title Command](#Faction-Title)<br>
+&nbsp;2.18 [Faction Rank Command](#Faction-Rank)<br>
+&nbsp;2.19 [Faction Money Commands](#Faction-Money-Commands)<br>
+&nbsp; 2.19.1 [Faction Balance](#Faction-Balance)<br>
+&nbsp; 2.19.2 [Faction Deposit](#Faction-Deposit)<br>
+&nbsp; 2.19.3 [Faction Withdraw](#Faction-Withdraw)<br>
+&nbsp; 2.19.4 [Faction Money: Faction to Faction](#Faction-Money:-Faction-to-Faction)<br>
+&nbsp; 2.19.5 [Faction Money: Faction to Player](#Faction-Money:-Faction-to-Player)<br>
+&nbsp; 2.19.6 [Faction Money: Player to Faction](#Faction-Money:-Player-to-Faction)<br>
 
 ***
-# **<a name="Getting-Started"></a>1. Getting Started**
+# **<a name="Starting-Commands"></a>1. Starting Commands**
 ## **`Warning: The commands listed are not meant to replace the official written guides made by the plugin creators or by such similar standing.`**<br>
 Required commands for starting and joining in the server.
 
-### <a name="Register"></a>1.1 Register
+### <a name="Register-Command"></a>1.1 Register Command
 *Usage:* `/register <password> <confirmpassword>`<br>
 *Example:* `/register Sample Sample`
 
 Registers an unregistered/unused player name or account, making it available for use. Be careful and create your password wisely as this command as well as `/login` are sensitive to uppercase letters.
 
-### <a name="Login"></a>1.2 Login
+### <a name="Login-Command"></a>1.2 Login Command
 *Usage:* `/login <password>`<br>
 *Example:* `/login Sample`
 
 Logins a registered/used player name or account, accessing the account and making it available for use, exclusive to the person that managed to get through the login session.
 
-### <a name="Hub"></a>1.3 Hub
+### <a name="Hub-Command"></a>1.3 Hub Command
 *Usage:* `/hub`
 
 Puts the player in the hub/lobby regardless the multiverse/server position.<br>
@@ -55,48 +62,48 @@ Commands available in PLC Factions and only exclusive to PLC Factions itself. So
 
 This command shows and lists available faction commands.
 
-### <a name="Faction-List"></a>2.2 Faction List
+### <a name="Faction-List-Command"></a>2.2 Faction List Command
 *Usage:* `/f list <page>`<br>
 *Example:* `/f list 2`<br>
 *Permissions:* `Everyone`
 
 This command lists all factions active in the faction server.
 
-### <a name="Faction-Info"></a>2.3 Faction Info
+### <a name="Faction-Info-Command"></a>2.3 Faction Info Command
 *Usage:* `/f f <faction.name/player.name>`, `/f faction <faction.name/player.name>`<br>
 *Example:* `/f f Dycoex`, `/f faction Dycoex`<br>
 *Permissions:* `Everyone`
 
 This command will displays the information of a certain faction or a player's faction on chat, only visible to you.
 
-### <a name="Faction-Player"></a>2.4 Faction Player
+### <a name="Faction-Player-Command"></a>2.4 Faction Player Command
 *Usage:* `/f player <player.name>`<br>
 *Example:* `/f player Steve`<br>
 *Permissions:* `Everyone`
 
 This command shows you the power and information of a player on chat, only visible to you.
 
-### <a name="Faction-Join"></a>2.5 Faction Join
+### <a name="Faction-Join-Command"></a>2.5 Faction Join Command
 *Usage:* `/f join <faction.name>`<br>
 *Example:* `/f join Dycoex`<br>
 *Permissions:* `Unaffiliated Players`, `Invited Players`
 
 Lets you join a faction as long as the faction you are planning to join in sent you an invitation. Any other way won't be possible as the only way is for a faction to give you an invitation to join their faction.
 
-### <a name="Faction-Leave"></a>2.6 Faction Leave
+### <a name="Faction-Leave-Command"></a>2.6 Faction Leave Command
 *Usage:* `/f leave`<br>
 *Permissions:* `Affiliated Players`
 
 This command will make you leave your faction. Executing this command will instantly make you leave your faction, if you're the only member left in your faction, it will be automatically disbanded.
 
-### <a name="Faction-Home"></a>2.7 Faction Home
+### <a name="Faction-Home-Command"></a>2.7 Faction Home Command
 *Usage:* `/f home`, `/f home <faction.name>`<br>
 *Example:* `/f home`, `/f home Dycoex`<br>
 *Permissions:* `Affiliated Players`
 
 Executing this command will teleport you to your faction home with a timer. However, to teleport into someone's faction home, their faction has to be your faction's ally.
 
-### <a name="Faction-Map"></a>2.8 Faction Map<br>
+### <a name="Faction-Map-Command"></a>2.8 Faction Map Command
 **Show Faction Map once** = *`[Primary Function]`*<br>
 *Usage:* `/f map`<br>
 *Permissions:* `Everyone`
@@ -108,14 +115,14 @@ Executing this command will teleport you to your faction home with a timer. Howe
 
 This command shows you a map that represents 49x17 chunks, you being in the middle and and a direction compass on the top left corner of the map. In the given radius, it also shows which factions have claimed the nearby chunks. Certain symbols are represented by the map as a counterpart for the faction names below.
 
-### <a name="Faction-Create"></a>2.9 Faction Create<br>
+### <a name="Faction-Create-Command"></a>2.9 Faction Create Command
 *Usage:* `/f create <faction.name>`, `/f new <faction.name>`<br>
 *Example:* `/f create Dycoex`, `/f new Dycoex`<br>
 *Permissions:* `Unaffiliated Players`
 
 Creates a faction when executed by a player.
 
-### <a name="Faction-Name"></a>2.10 Faction Name<br>
+### <a name="Faction-Name-Command"></a>2.10 Faction Name Command
 *Usage:* `/f name <new name>`<br>
 *Example:* `/f name Dycoex2`<br>
 *Permissions:* `Leader`
@@ -126,54 +133,54 @@ These characters are not accepted by the plugin in a faction name:
 `~ ! @ # $ % ^ & * ( ) - _ = + [ { ] } ; : ' | , < . > / ?`<br>
 For unknown reasons, it counts `"` and `\` as blank spaces/characters and they are completely available for faction name uses.
 
-### <a name="Faction-Description"></a>2.11 Faction Description<br>
+### <a name="Faction-Description-Command"></a>2.11 Faction Description Command<br>
 *Usage:* `/f description <description>`, `/f desc <description>`<br>
 *Example:* `/f description A bad faction`, `/f desc A bad faction`<br>
 *Permissions:* `Leader`, `Officers`
 
 Sets whatever the description you have executed with the command.
 
-### <a name="Faction-Message-of-the-Day"></a>2.12 Faction Message of the Day<br>
+### <a name="Faction-Message-of-the-Day-Command"></a>2.12 Faction Message of the Day Comamand<br>
 *Usage:* `/f motd <motd.set>`<br>
 *Example:* `/f motd It is Christmas! Free 200 PHP for members`<br>
 *Permissions:* `Leader`, `Officers`
 
 This command is used for setting your Message of the Day in your faction for everyone to see. If you have already your Message of the Day in your faction, executing this command will replace your current motd.
 
-### <a name="Faction-Sethome"></a>2.13 Faction Sethome<br>
+### <a name="Faction-Sethome-Command"></a>2.13 Faction Sethome Command<br>
 *Usage:* `/f sethome`<br>
 *Permissions:*  `Leader`, `Officers`
 
 Sets your faction home when executed, the home will be put in place where you executed that command. You can only set your faction home at your territories, setting your faction home outside your territories are not possible.
 
-### <a name="Faction-Unsethome"></a>2.14 Faction Unsethome<br>
+### <a name="Faction-Unsethome-Command"></a>2.14 Faction Unsethome Command<br>
 *Usage:* `/f unsethome`<br>
 *Permissions:* `Leader`, `Officers`
 
 Removes the current faction home of the faction you are in.
 
-### <a name="Faction-Invite"></a>2.15 Faction Invite<br>
+### <a name="Faction-Invite-Command"></a>2.15 Faction Invite Command<br>
 *Usage:* `/f invite <player.name>`<br>
 *Example:* `/f invite whosyourdaddy`<br>
 *Permissions:* `Leader`, `Officer`
 
 Gives invitation to a player, they have their choice to accept the invitation or not.
 
-### <a name="Faction-Kick"></a>2.16 Faction Kick<br>
+### <a name="Faction-Kick-Command"></a>2.16 Faction Kick Command<br>
 *Usage:* `/f kick <player.name>`<br>
 *Example:* `/f kick whosyourdaddy`<br>
 *Permissions:* `Leader`, `Officer`
 
 Kicks a player that is in your faction, kicking someone on the same footing/level or higher ranking is not possible. Leader has the choice to kick someone regardless of ranking meanwhile Officers can only kick Members.
 
-### <a name="Faction-Title"></a>2.17 Faction Title<br>
+### <a name="Faction-Title-Command"></a>2.17 Faction Title Command<br>
 *Usage:* `/f title <player.name> <title>`<br>
 *Example:* `/f title whosyourdaddy Democrat`<br>
 *Permissions:* `Leader, `Officer`
 
 Changes a player's title, a feature that lets you specify which player you want to give a title.
 
-### <a name="Faction-Rank"></a>2.18 Faction Rank<br>
+### <a name="Faction-Rank-Command"></a>2.18 Faction Rank Command<br>
 *Usage:* `/f rank <player.name>` = *`[Primary Function]`*<br>
 *Example:* `/f rank whosyourdaddy`
 
@@ -181,6 +188,70 @@ The primary function of the command allows you to check the rank of a certain pl
 
 *Usage:* `/f rank <player.name> <rank>` = *`[Secondary Function]`*<br>
 *Example:* `/f rank whosyourdaddy officer`
+*Permissions:* `Leader`
 
 The secondary function of the command allows you to change the rank of a person inside your faction. Leaders have full control and access to this command but uncertain for Officers rank. As, it may or may not work with other Officers.
+
+### <a name="Faction-Money-Commands"></a>2.19 Faction Money Commands<br>
+Commands listed below are for managing your faction money.
+
+**<a name="Faction-Balance"></a>Check Faction Balance/Money**<br>
+*Usage:* `/f money balance`, `/f money bal`<Br>
+*Permissions:* `Everyone`
+
+This command is used for checking your faction balance or someone else's faction.
+
+**Check Other Faction's Balance/Money**<br>
+*Usage:* `/f money balance <faction.name>`, `/f money bal <faction.name>`<br>
+*Example:* `/f money balance Dycoex`, `/f money bal Dycoex`<br>
+*Permissions:* `Everyone`
+
+***
+
+**<a name="Faction-Deposit"></a>Deposit Money to your faction**<br>
+*Usage:* `/f money deposit <amount>`<br>
+*Example:* `/f money deposit 100`<br>
+*Permissions:* `Everyone`
+
+This lets you deposit some of your balance in your faction. Be careful on depositing as a member, you wouldn't be able to withdraw the money you've given as you have no permission.
+
+**Deposit Money to other factions**<br>
+*Usage:* `/f money deposit <amount> <faction.name>`<br>
+*Example:* `/f money deposit 100 Astrum`<br>
+*Permissions:* `Everyone`
+
+This command lets you deposit some of your balance in a other factions.
+
+***
+
+**<a name="Faction-Withdraw"></a>Withdraw Money from faction**<br>
+*Usage:* `/f money withdraw <amount>`<br>
+*Example:* `/f money withdraw 100`<br>
+*Permissions:* `Leader`, `Officer`
+
+This command lets you take some balance in your faction.
+
+***
+> **Other Faction Money-Related Commands**
+
+**<a name="Faction-Money:-Faction-to-Faction"></a>Faction Money: Faction to Faction**<br>
+*Usage:* `/f money ff <amount> <your.faction.name> <recipient-faction>`<br>
+*Example:* `/f money ff 100 Dycoex Astrum`<br>
+*Permissions:* `Leader`, `Officers`
+
+**`Note: This command has no other use than donating your faction balance to another faction. Which means, faction deposit command is a much more suited for the action. As this command is more compatible for Staff Members or Opped Staff Members`**
+
+**<a name="Faction-Money:-Faction-to-Player"></a>Faction Money: Faction to Player**<br>
+*Usage:* `/f money fp <amount> <your.faction.name> <recipient-player>`<br>
+*Example:* `/f money fp 100 Dycoex LUMERIA`<br>
+*Permissions:* `Leader`, `Officers`
+
+Gives the player directly some of your faction money or balance. This command is much easier and faster to use rather than withdrawing your faction money and then trading it to the player to give the money to the desired player.
+
+**<a name="Faction-Money:-Player-to-Faction"></a>Faction Money: Player to Faction**<br>
+*Usage:* `/f money pf <amount> <your.username> <recipient-faction>`<br>
+*Example:* `/f money pf 100 whosyourdaddy Astrum`<br>
+*Permissions:* `Affiliated Players`
+
+Gives a faction directly some of your money. Faction Money Deposit (/f money deposit) is a better command to use as the command has a lesser complex structuring. 
 
