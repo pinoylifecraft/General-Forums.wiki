@@ -271,3 +271,16 @@ Gives the player directly some of your faction money or balance. This command is
 
 Gives money to a faction. Faction Money Deposit (/f money deposit) is a better command to use as the command has a lesser complex structuring. 
 
+### <a name="Faction-See-Chunks"></a>2.20 Faction See Chunks<br>
+**Toggle See Chunk**<br>
+*Usage:* `/f seechunk`<br>
+*Permissions:* `Everyone`
+
+You will be able to see the chunks, based through the smoke particles and can be toggled on and off by executing the command.
+
+**Toggle See Chunk (Old)**<br>
+*Usage:* `/f seechunkold`<br>
+*Permissions:* `Everyone`
+
+You will be able to see the chunks, based through glass and glowstones and will disappear for few seconds. This command is harder to use as it freezes for a short period of time and the time you needed to look at the glass/glowstone towers are wasted.
+
