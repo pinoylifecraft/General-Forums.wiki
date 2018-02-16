@@ -141,7 +141,7 @@ This command is used for setting your Message of the Day in your faction for eve
 *Usage:* `/f sethome`<br>
 *Permissions:*  `Leader`, `Officers`
 
-Sets your faction home when executed, the home will be put in place where you executed that command.
+Sets your faction home when executed, the home will be put in place where you executed that command. You can only set your faction home at your territories, setting your faction home outside your territories are not possible.
 
 ### <a name="Faction-Unsethome"></a>2.14 Faction Unsethome<br>
 *Usage:* `/f unsethome`<br>
