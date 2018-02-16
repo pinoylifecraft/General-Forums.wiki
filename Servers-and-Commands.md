@@ -14,6 +14,11 @@
 &nbsp;2.8 [Faction Map](#Faction-Map)<br>
 &nbsp;2.9 [Faction Create](#Faction-Create)<br>
 &nbsp;2.10 [Faction Name](#Faction-Name)<br>
+&nbsp;2.11 [Faction Description](#Faction-Description)<br>
+&nbsp;2.12 [Faction MOTD](#Faction-Message-of-the-Day)<br>
+&nbsp;2.13 [Faction Sethome](#Faction-Sethome)<br>
+&nbsp;2.14 [Faction Unsethome](#Faction-Unsethome)<br>
+&nbsp;2.15 [Faction Invite](#Faction-Invite)<br>
 
 ***
 # **<a name="Getting-Started"></a>1. Getting Started**
@@ -42,67 +47,111 @@ Commands available in PLC Factions and only exclusive to PLC Factions itself. So
 
 ### <a name="Faction-Help-Command"></a>2.1 Faction Help Command
 *Usage:* `/f ? <page>`, `/f h <page>`, `/f help <page>`<br>
-*Example:* `/f ? 2`, `/f h 2`, `/f help 2`
+*Example:* `/f ? 2`, `/f h 2`, `/f help 2`<br>
+*Permissions:* `Everyone`
 
 This command shows and lists available faction commands.
 
 ### <a name="Faction-List"></a>2.2 Faction List
 *Usage:* `/f list <page>`<br>
-*Example:* `/f list 2`
+*Example:* `/f list 2`<br>
+*Permissions:* `Everyone`
 
 This command lists all factions active in the faction server.
 
 ### <a name="Faction-Info"></a>2.3 Faction Info
 *Usage:* `/f f <faction.name/player.name>`, `/f faction <faction.name/player.name>`<br>
-*Example:* `/f f Dycoex`, `/f faction Dycoex`
+*Example:* `/f f Dycoex`, `/f faction Dycoex`<br>
+*Permissions:* `Everyone`
 
 This command will displays the information of a certain faction or a player's faction on chat, only visible to you.
 
 ### <a name="Faction-Player"></a>2.4 Faction Player
 *Usage:* `/f player <player.name>`<br>
-*Example:* `/f player Steve`
+*Example:* `/f player Steve`<br>
+*Permissions:* `Everyone`
 
 This command shows you the power and information of a player on chat, only visible to you.
 
 ### <a name="Faction-Join"></a>2.5 Faction Join
 *Usage:* `/f join <faction.name>`<br>
-*Example:* `/f join Dycoex`
+*Example:* `/f join Dycoex`<br>
+*Permissions:* `Unaffiliated Players`, `Invited Players`
 
 Lets you join a faction as long as the faction you are planning to join in sent you an invitation. Any other way won't be possible as the only way is for a faction to give you an invitation to join their faction.
 
 ### <a name="Faction-Leave"></a>2.6 Faction Leave
-*Usage:* `/f leave`
+*Usage:* `/f leave`<br>
+*Permissions:* `Affiliated Players`
 
 This command will make you leave your faction. Executing this command will instantly make you leave your faction, if you're the only member left in your faction, it will be automatically disbanded.
 
 ### <a name="Faction-Home"></a>2.7 Faction Home
 *Usage:* `/f home`, `/f home <faction.name>`<br>
-*Example:* `/f home`, `/f home Dycoex`
+*Example:* `/f home`, `/f home Dycoex`<br>
+*Permissions:* `Affiliated Players`
 
 Executing this command will teleport you to your faction home with a timer. However, to teleport into someone's faction home, their faction has to be your faction's ally.
 
 ### <a name="Faction-Map"></a>2.8 Faction Map<br>
 **Show Faction Map once**<br>
-*Usage:* `/f map`
+*Usage:* `/f map`<br>
+*Permissions:* `Everyone`
 
 **Auto Updating Faction Map** = *`[Secondary Function]`*<br>
 *Usage:* `/f map <on/off>`<br>
-*Example:* `/f map on`, `/f map off`
+*Example:* `/f map on`, `/f map off`<br>
+*Permissions:* `Everyone`
 
 This command shows you a map that represents 49x17 chunks, you being in the middle and and a direction compass on the top left corner of the map. In the given radius, it also shows which factions have claimed the nearby chunks. Certain symbols are represented by the map as a counterpart for the faction names below.
 
 ### <a name="Faction-Create"></a>2.9 Faction Create<br>
 *Usage:* `/f create <faction.name>`, `/f new <faction.name>`<br>
-*Example:* `/f create Dycoex`, `/f new Dycoex`
+*Example:* `/f create Dycoex`, `/f new Dycoex`<br>
+*Permissions:* `Unaffiliated Players`
 
 Creates a faction when executed by a player.
 
 ### <a name="Faction-Name"></a>2.10 Faction Name<br>
 *Usage:* `/f name <new name>`<br>
-*Example:* `/f name Dycoex2`
+*Example:* `/f name Dycoex2`<br>
+*Permissions:* `Leader`
 
 Changes and renames your faction's name.<br>
 
 These characters are not accepted by the plugin in a faction name:
 `~ ! @ # $ % ^ & * ( ) - _ = + [ { ] } ; : ' | , < . > / ?`<br>
 For unknown reasons, it counts `"` and `\` as blank spaces/characters and they are completely available for faction name uses.
+
+### <a name="Faction-Description"></a>2.11 Faction Description<br>
+*Usage:* `/f description <description>`, `/f desc <description>`<br>
+*Example:* `/f description A bad faction`, `/f desc A bad faction`<br>
+*Permissions:* `Leader`, `Officers`
+
+Sets whatever the description you have executed with the command.
+
+### <a name="Faction-Message-of-the-Day"></a>2.12 Faction Message of the Day<br>
+*Usage:* `/f motd <motd.set>`<br>
+*Example:* `/f motd It is Christmas! Free 200 PHP for members`<br>
+*Permissions:* `Leader`, `Officers`
+
+This command is used for setting your Message of the Day in your faction for everyone to see. If you have already your Message of the Day in your faction, executing this command will replace your current motd.
+
+### <a name="Faction-Sethome"></a>2.13 Faction Sethome<br>
+*Usage:* `/f sethome`<br>
+*Permissions:*  `Leader`, `Officers`
+
+Sets the faction home on where you are standing.
+
+### <a name="Faction-Unsethome"></a>2.14 Faction Unsethome<br>
+*Usage:* `/f unsethome`<br>
+*Permissions:* `Leader`, `Officers`
+
+Removes the current faction home of the faction you are in.
+
+### <a name=Faction-Invite"></a>2.15 Faction Invite<br>
+*Usage:* `/f invite <player.name>`<br>
+*Example:* `/f invite whosyourdaddy>`<br>
+*Permissions:* `Leader`, `Officer`
+
+Gives invitation to a player, they have their choice to accept the invitation or not.
