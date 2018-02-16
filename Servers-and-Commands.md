@@ -1,3 +1,19 @@
+## Tags/Keys Used
+1. *`Usage`* - Procedure of executing the command.<br>
+2. *`Example`* - The most practical model or sample of the command, partnered with the *`Usage`* tag.<br>
+3. *`Permissions`* - Individuals and Ranks that has access to the command listed.<br>
+&nbsp;3.1 *`Everyone`* - Available for everyone, affiliated or unaffiliated.<br>
+&nbsp;3.2 *`Affiliated`* - Available for players that are in a faction, regardless of rank.<br>
+&nbsp;3.3 *`Unaffiliated`* - Only exclusive to players without a faction.<br>
+&nbsp;3.4 *`Leader`* - This rank has access to the command.<br>
+&nbsp;3.5 *`Officers`* - This rank has access to the command.
+4. *`Function`*<br>
+&nbsp;4.1 *`Primary Function`* - The first use for the command, assuming there's another one.<br>
+&nbsp;4.2 *`Secondary Function`* - The second use for the command, different way to execute the command, implying there's 
+a another way of using it.
+
+***
+
 > ### Table of Contents
 1. [Starting Commands](#Starting-Commands)<br>
 &nbsp;1.1 [Register Command](#Register-Command)<br>
