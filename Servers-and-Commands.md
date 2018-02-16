@@ -69,7 +69,7 @@ Logins a registered/used player name or account, accessing the account and makin
 Puts the player in the hub/lobby regardless the multiverse/server position.<br>
 
 # **<a name=Faction-Commands></a>2. Faction Commands**
-Commands available in PLC Factions and only exclusive to PLC Factions itself. Some of these commands might help you in factions generally or help you setup your factions easier and faster.
+Commands available in PLC Factions and only exclusive to PLC Factions itself. These commands listed below are very important to the faction server.
 
 ### <a name="Faction-Help-Command"></a>2.1 Faction Help Command
 *Usage:* `/f ? <page>`, `/f h <page>`, `/f help <page>`<br>
