@@ -269,5 +269,5 @@ Gives the player directly some of your faction money or balance. This command is
 *Example:* `/f money pf 100 whosyourdaddy Astrum`<br>
 *Permissions:* `Everyone`
 
-Gives a faction directly some of your money. Faction Money Deposit (/f money deposit) is a better command to use as the command has a lesser complex structuring. 
+Gives money to a faction. Faction Money Deposit (/f money deposit) is a better command to use as the command has a lesser complex structuring. 
 
