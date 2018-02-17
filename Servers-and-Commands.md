@@ -45,6 +45,7 @@ a another way of using it.
 &nbsp; 2.19.4 [Faction Money: Faction to Faction](#Faction-Money:-Faction-to-Faction)<br>
 &nbsp; 2.19.5 [Faction Money: Faction to Player](#Faction-Money:-Faction-to-Player)<br>
 &nbsp; 2.19.6 [Faction Money: Player to Faction](#Faction-Money:-Player-to-Faction)<br>
+&nbsp;2.20 [Faction See Chunks](#Faction-See-Chunks)<br>
 
 ***
 # **<a name="Starting-Commands"></a>1. Starting Commands**
@@ -203,7 +204,7 @@ Changes a player's title, a feature that lets you specify which player you want 
 The primary function of the command allows you to check the rank of a certain player written on the command executed.
 
 *Usage:* `/f rank <player.name> <rank>` = *`[Secondary Function]`*<br>
-*Example:* `/f rank whosyourdaddy officer`
+*Example:* `/f rank whosyourdaddy officer`<br>
 *Permissions:* `Leader`
 
 The secondary function of the command allows you to change the rank of a person inside your faction. Leaders have full control and access to this command but uncertain for Officers rank. As, it may or may not work with other Officers.
@@ -270,6 +271,8 @@ Gives the player directly some of your faction money or balance. This command is
 *Permissions:* `Everyone`
 
 Gives money to a faction. Faction Money Deposit (/f money deposit) is a better command to use as the command has a lesser complex structuring. 
+
+***
 
 ### <a name="Faction-See-Chunks"></a>2.20 Faction See Chunks<br>
 **Toggle See Chunk**<br>
