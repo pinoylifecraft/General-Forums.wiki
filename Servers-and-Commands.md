@@ -46,6 +46,7 @@ a another way of using it.
 &nbsp; 2.19.5 [Faction Money: Faction to Player](#Faction-Money:-Faction-to-Player)<br>
 &nbsp; 2.19.6 [Faction Money: Player to Faction](#Faction-Money:-Player-to-Faction)<br>
 &nbsp;2.20 [Faction See Chunks](#Faction-See-Chunks)<br>
+&nbsp;2.21 [Faction Territory Titles](#Faction-Territory-Titles)<br>
 
 ***
 # **<a name="Starting-Commands"></a>1. Starting Commands**
@@ -287,3 +288,16 @@ You will be able to see the chunks, based through the smoke particles and can be
 
 You will be able to see the chunks, based through glass and glowstones and will disappear for few seconds. This command is harder to use as it freezes for a short period of time and the time you needed to look at the glass/glowstone towers are wasted.
 
+### <a name="Faction-Territory-Tiles"></a>2.21 Faction Territory Titles<br>
+
+**Toggle Territory Titles `(On)`**<br>
+*Usage:* `/f territorytitles on`, `/f tt on`<br>
+*Permissions:* `Everyone`
+
+Toggling Territory Titles "on" enables you to see faction titles in the middle of the screen everytime you go to a unique faction territory.
+
+**Toggle Territory Titles `(Off)`**<br>
+*Usage:* `/f territorytitles off`, `/f tt of`<br>
+*Permissions:* `Everyone`
+
+Toggling Territory Titles "off" prevents you to see faction titles in the middle of the screen everytime you go to a unique faction territory but instead it puts the title and descriptions on the chat.
