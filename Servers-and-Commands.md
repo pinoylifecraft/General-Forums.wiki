@@ -18,7 +18,8 @@ a another way of using it.
 1. [Starting Commands](#Starting-Commands)<br>
 &nbsp;1.1 [Register Command](#Register-Command)<br>
 &nbsp;1.2 [Login Command](#Login-Command)<br>
-&nbsp;1.3 [Hub Command](#Hub-Command)<br>
+&nbsp;1.3 [Change Password Command](#Change-Password-Command)<br>
+&nbsp;1.4 [Hub Command](#Hub-Command)<br>
 2. [Factions](#Faction-Commands)<br>
 &nbsp;2.1 [Faction Help Command](#Faction-Help-Command)<br>
 &nbsp;2.2 [Faction List Command](#Faction-List)<br>
@@ -47,6 +48,8 @@ a another way of using it.
 &nbsp; 2.19.6 [Faction Money: Player to Faction](#Faction-Money:-Player-to-Faction)<br>
 &nbsp;2.20 [Faction See Chunks](#Faction-See-Chunks)<br>
 &nbsp;2.21 [Faction Territory Titles](#Faction-Territory-Titles)<br>
+&nbsp;2.22 [Faction Status](#Faction-Status)<br>
+
 
 ***
 # **<a name="Starting-Commands"></a>1. Starting Commands**
@@ -65,7 +68,13 @@ Registers an unregistered/unused player name or account, making it available for
 
 Logins a registered/used player name or account, accessing the account and making it available for use, exclusive to the person that managed to get through the login session.
 
-### <a name="Hub-Command"></a>1.3 Hub Command
+### <a name="Change-Password-Command"></a>1.3 Change Password Command
+*Usage:* `/changepassword <currentpassword> <newpassword>`<br>
+*Example:* `/changepassword Sample1 Sample2`
+
+Changes a user's password, the performer of this action must know the current password of the account before changing it into a new one.
+
+### <a name="Hub-Command"></a>1.4 Hub Command
 *Usage:* `/hub`
 
 Puts the player in the hub/lobby regardless the multiverse/server position.<br>
@@ -132,6 +141,8 @@ Executing this command will teleport you to your faction home with a timer. Howe
 *Permissions:* `Everyone`
 
 This command shows you a map that represents 49x17 chunks, you being in the middle and and a direction compass on the top left corner of the map. In the given radius, it also shows which factions have claimed the nearby chunks. Certain symbols are represented by the map as a counterpart for the faction names below.
+
+<br>![replace](https://image.ibb.co/mFcUy7/Faction_Map.png)
 
 ### <a name="Faction-Create-Command"></a>2.9 Faction Create Command
 *Usage:* `/f create <faction.name>`, `/f new <faction.name>`<br>
@@ -301,3 +312,12 @@ Toggling Territory Titles "on" enables you to see faction titles in the middle o
 *Permissions:* `Everyone`
 
 Toggling Territory Titles "off" prevents you to see faction titles in the middle of the screen everytime you go to a unique faction territory but instead it puts the title and descriptions on the chat.
+
+### <a name="Faction-Status"></a>2.22 Faction Status<br>
+*Usage:* `/f status <page> <faction.name>`, `/f status <page> <player.name>`<br>
+*Example:* `/f status 1 <Dycoex>`, `/f status 1 whosyourdaddy`<br>
+*Permissions:* `Everyone`
+
+Shows the status of the faction you executed with the command.
+
+### <a name="Faction-Claim"></a>2.23 Faction Claim<br>
