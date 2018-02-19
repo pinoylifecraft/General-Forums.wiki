@@ -406,7 +406,7 @@ Unclaim by circles and the size of unclaims varies from the radius chosen.
 *Usage:* `/f access view`<br>
 *Permissions:* `Leader`, `Officers`
 
-Views the accesses on a faction territory chunk.
+Views who has accesses to that territory chunk.+
 
 **<a name="Faction-Access-Player"></a>2.25.2 Faction Access Player**<br>
 
@@ -416,7 +416,7 @@ Views the accesses on a faction territory chunk.
 
 Gives access to a player on a faction territory chunk.<br>
 
-Putting "*`on`*" on the command will give them access regardless of the current access while "*`off`*" does the opposite meanwhile if not specifying if it is "*`on`*" or "*`off`*" will change the access from "*`on`*" to "*`off`*" or vice versa
+Putting "*`on`*" on the command will give them access regardless of the current access while "*`off`*" does the opposite meanwhile if not specifying if it is "*`on`*" or "*`off`*" will change the access from "*`on`*" to "*`off`*" or vice versa.
 
 **<a name="Faction-Access-Faction"></a>2.25.3 Faction Access Faction**<br>
 
@@ -426,4 +426,5 @@ Putting "*`on`*" on the command will give them access regardless of the current 
 
 Gives access to a faction on a faction territory chunk.<br>
 
-Putting "*`on`*" on the command will give them access regardless of the current access while "*`off`*" does the opposite meanwhile if not specifying if it is "*`on`*" or "*`off`*" will change the access from "*`on`*" to "*`off`*" or vice versa
+Putting "*`on`*" on the command will give them access regardless of the current access while "*`off`*" does the opposite meanwhile if not specifying if it is "*`on`*" or "*`off`*" will change the access from "*`on`*" to "*`off`*" or vice versa.
+
