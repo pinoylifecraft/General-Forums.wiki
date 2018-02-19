@@ -41,27 +41,27 @@ a another way of using it.<br>
 &nbsp;2.17 [Faction Title Command](#Faction-Title)<br>
 &nbsp;2.18 [Faction Rank Command](#Faction-Rank)<br>
 &nbsp;2.19 [Faction Money Commands](#Faction-Money-Commands)<br>
-&nbsp;**·** 2.19.1 [Faction Balance](#Faction-Balance)<br>
-&nbsp;**·** 2.19.2 [Faction Deposit](#Faction-Deposit)<br>
-&nbsp;**·** 2.19.3 [Faction Withdraw](#Faction-Withdraw)<br>
-&nbsp;**·** 2.19.4 [Faction Money: Faction to Faction](#Faction-Money:-Faction-to-Faction)<br>
-&nbsp;**·** 2.19.5 [Faction Money: Faction to Player](#Faction-Money:-Faction-to-Player)<br>
-&nbsp;**·** 2.19.6 [Faction Money: Player to Faction](#Faction-Money:-Player-to-Faction)<br>
+&nbsp; **·** 2.19.1 [Faction Balance](#Faction-Balance)<br>
+&nbsp; **·** 2.19.2 [Faction Deposit](#Faction-Deposit)<br>
+&nbsp; **·** 2.19.3 [Faction Withdraw](#Faction-Withdraw)<br>
+&nbsp; **·** 2.19.4 [Faction Money: Faction to Faction](#Faction-Money:-Faction-to-Faction)<br>
+&nbsp; **·** 2.19.5 [Faction Money: Faction to Player](#Faction-Money:-Faction-to-Player)<br>
+&nbsp; **·** 2.19.6 [Faction Money: Player to Faction](#Faction-Money:-Player-to-Faction)<br>
 &nbsp;2.20 [Faction See Chunks](#Faction-See-Chunks)<br>
 &nbsp;2.21 [Faction Territory Titles](#Faction-Territory-Titles)<br>
 &nbsp;2.22 [Faction Status](#Faction-Status)<br>
 &nbsp;2.23 [Faction Claim](#Faction-Claim)<br>
-&nbsp;**·** 2.23.1 [Faction Claim One](#Faction-Claim-One)<br>
-&nbsp;**·** 2.23.2 [Faction Claim Auto](#Faction-Claim-Auto)<br>
-&nbsp;**·** 2.23.3 [Faction Claim Fill](#Faction-Claim-Fill)<br>
-&nbsp;**·** 2.23.4 [Faction Claim Square](#Faction-Claim-Square)<br>
-&nbsp;**·** 2.23.5 [Faction Claim Circle](#Faction-Claim-Circle)<br>
+&nbsp; **·** 2.23.1 [Faction Claim One](#Faction-Claim-One)<br>
+&nbsp; **·** 2.23.2 [Faction Claim Auto](#Faction-Claim-Auto)<br>
+&nbsp; **·** 2.23.3 [Faction Claim Fill](#Faction-Claim-Fill)<br>
+&nbsp; **·** 2.23.4 [Faction Claim Square](#Faction-Claim-Square)<br>
+&nbsp; **·** 2.23.5 [Faction Claim Circle](#Faction-Claim-Circle)<br>
 &nbsp;2.24 [Faction Unclaim](#Faction-Unclaim)<br>
-&nbsp;**·** 2.24.1 [Faction Unclaim One](#Faction-Unclaim-One)<br>
-&nbsp;**·** 2.24.2 [Faction Unclaim Auto](#Faction-Unclaim-Auto)<br>
-&nbsp;**·** 2.24.3 [Faction Unclaim Fill](#Faction-Unclaim-Fill)<br>
-&nbsp;**·** 2.24.4 [Faction Unclaim Square](#Faction-Unclaim-Square)<br>
-&nbsp;**·** 2.24.5 [Faction Unclaim Circle](#Faction-Unclaim-Circle)<br>
+&nbsp; **·** 2.24.1 [Faction Unclaim One](#Faction-Unclaim-One)<br>
+&nbsp; **·** 2.24.2 [Faction Unclaim Auto](#Faction-Unclaim-Auto)<br>
+&nbsp; **·** 2.24.3 [Faction Unclaim Fill](#Faction-Unclaim-Fill)<br>
+&nbsp; **·** 2.24.4 [Faction Unclaim Square](#Faction-Unclaim-Square)<br>
+&nbsp; **·** 2.24.5 [Faction Unclaim Circle](#Faction-Unclaim-Circle)<br>
 
 ***
 # **<a name="Starting-Commands"></a>1. Starting Commands**
@@ -385,7 +385,6 @@ Auto unclaims a chunk of wilderness.
 
 Unclaims a group of connected territories, converting all of your territories in the space into Wilderness. It won't unclaim territories that are far away.
 
-
 **<a name="Faction-Unclaim-Square"></a>2.24.4 Faction Unclaim Square**<br>
 *Usage:* `/f unclaim square <radius=1>`<br>
 *Permissions:* `Leader`, `Officers`
@@ -397,3 +396,26 @@ Unclaim by squares and the size of unclaims varies from the radius chosen.
 *Permissions:* `Leader`, `Officers`
 
 Unclaim by circles and the size of unclaims varies from the radius chosen.
+
+###<a name="Faction-Access"></a>2.25 Faction Access<br>
+**<a name="Faction-Access-View"></a>2.25.1 Faction Access View**<br>
+*Usage:* `/f access view`<br>
+*Permissions:* `Leader`, `Officers`
+
+Views the access of a faction territory.
+
+**<a name="Faction-Access-Player"></a>2.25.2 Faction Access Player**<br>
+
+**Faction Access Player** = *`On and Off`*<br>
+*Usage:* `/f access player <player> <on/off/toggle><br>
+*Permissions:* `Leader`
+
+Gives access to a player.<br>
+
+Putting "*`on`*" on the command will give them access regardless of the current access while "*`off`*" does the opposite meanwhile if not specifying if it is "*`on`*" or "*`off`*" will change the access from "*`on`*" to "*`off`*" or vice versa
+
+**Faction Access Faction** = *`On and Off`*<br>
+*Usage:* `/f access faction <faction> <on/off/toggle><br>
+*Permissions:* `Leader`
+
+Putting "*`on`*" on the command will give them access regardless of the current access while "*`off`*" does the opposite meanwhile if not specifying if it is "*`on`*" or "*`off`*" will change the access from "*`on`*" to "*`off`*" or vice versa
