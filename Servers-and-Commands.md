@@ -40,16 +40,21 @@ a another way of using it.
 &nbsp;2.17 [Faction Title Command](#Faction-Title)<br>
 &nbsp;2.18 [Faction Rank Command](#Faction-Rank)<br>
 &nbsp;2.19 [Faction Money Commands](#Faction-Money-Commands)<br>
-&nbsp; 2.19.1 [Faction Balance](#Faction-Balance)<br>
-&nbsp; 2.19.2 [Faction Deposit](#Faction-Deposit)<br>
-&nbsp; 2.19.3 [Faction Withdraw](#Faction-Withdraw)<br>
-&nbsp; 2.19.4 [Faction Money: Faction to Faction](#Faction-Money:-Faction-to-Faction)<br>
-&nbsp; 2.19.5 [Faction Money: Faction to Player](#Faction-Money:-Faction-to-Player)<br>
-&nbsp; 2.19.6 [Faction Money: Player to Faction](#Faction-Money:-Player-to-Faction)<br>
+&nbsp;**·** 2.19.1 [Faction Balance](#Faction-Balance)<br>
+&nbsp;**·** 2.19.2 [Faction Deposit](#Faction-Deposit)<br>
+&nbsp;**·** 2.19.3 [Faction Withdraw](#Faction-Withdraw)<br>
+&nbsp;**·** 2.19.4 [Faction Money: Faction to Faction](#Faction-Money:-Faction-to-Faction)<br>
+&nbsp;**·** 2.19.5 [Faction Money: Faction to Player](#Faction-Money:-Faction-to-Player)<br>
+&nbsp;**·** 2.19.6 [Faction Money: Player to Faction](#Faction-Money:-Player-to-Faction)<br>
 &nbsp;2.20 [Faction See Chunks](#Faction-See-Chunks)<br>
 &nbsp;2.21 [Faction Territory Titles](#Faction-Territory-Titles)<br>
 &nbsp;2.22 [Faction Status](#Faction-Status)<br>
-
+&nbsp;2.23 [Faction Claim](#Faction-Claim)<br>
+&nbsp;**·** 2.23.1 [Faction Claim One](#Faction-Claim-One)<br>
+&nbsp;**·** 2.23.2 [Faction Claim Auto](#Faction-Claim-Auto)<br>
+&nbsp;**·** 2.23.3 [Faction Claim Fill](#Faction-Claim-Fill)<br>
+&nbsp;**·** 2.23.4 [Faction Claim Square](#Faction-Claim-Square)<br>
+&nbsp;**·** 2.23.5 [Faction Claim Circle](#Faction-Claim-Circle)<br>
 
 ***
 # **<a name="Starting-Commands"></a>1. Starting Commands**
@@ -321,3 +326,34 @@ Toggling Territory Titles "off" prevents you to see faction titles in the middle
 Shows the status of the faction you executed with the command.
 
 ### <a name="Faction-Claim"></a>2.23 Faction Claim<br>
+**<a name="Faction-Claim-Auto"></a>2.23.1 Faction Claim One**<br>
+*Usage:* `/f claim one`<br>
+*Permissions:* `Leader`, `Officer`
+
+Claims one chunk of wilderness.
+
+**<a name="Faction-Claim-Auto"></a>2.23.2 Faction Claim Auto**<br>
+*Usage:* `/f claim auto`<br>
+*Permissions:* `Leader`, `Officers`
+
+Auto claims a chunk of wilderness.
+
+**<a name="Faction-Claim-Fill"></a>2.23.3 Faction Claim Fill**<br>
+*Usage:* `/f claim fill`<br>
+*Permissions:* `Leader`, `Officers`
+
+Claims a hollow territory, converting all Wilderness in the middle of the base into yours.
+
+**<a name="Faction-Claim-Square"></a>2.23.4 Faction Claim Square**<br>
+*Usage:* `/f claim square <radius=1>`<br>
+*Permissions:* `Leader`, `Officers`
+
+Claim by squares and the size of claims varies from the radius chosen.
+
+**<a name="Faction-Claim-Circle"></a>2.23.5 Faction Claim Circle**<br>
+*Usage:* `/f claim circle <radius=1>`<br>
+*Permissions:* `Leader`, `Officers`
+
+Claim by circles and the size of claims varies from the radius chosen.
+
+###
