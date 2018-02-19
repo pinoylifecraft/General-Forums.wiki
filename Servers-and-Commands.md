@@ -62,6 +62,10 @@ a another way of using it.<br>
 &nbsp; **·** 2.24.3 [Faction Unclaim Fill](#Faction-Unclaim-Fill)<br>
 &nbsp; **·** 2.24.4 [Faction Unclaim Square](#Faction-Unclaim-Square)<br>
 &nbsp; **·** 2.24.5 [Faction Unclaim Circle](#Faction-Unclaim-Circle)<br>
+&nbsp;2.25 [Faction Access](#Faction-Access)<br>
+&nbsp; **·** 2.25.1 [Faction Access View](#Faction-Access-View)<br>
+&nbsp; **·** 2.25.2 [Faction Access Player](#Faction-Access-Player)<br>
+&nbsp; **.** 2.25.3 [Faction Access Faction](#Faction-Access-Faction)<br>
 
 ***
 # **<a name="Starting-Commands"></a>1. Starting Commands**
@@ -397,25 +401,29 @@ Unclaim by squares and the size of unclaims varies from the radius chosen.
 
 Unclaim by circles and the size of unclaims varies from the radius chosen.
 
-###<a name="Faction-Access"></a>2.25 Faction Access<br>
+### <a name="Faction-Access"></a>2.25 Faction Access<br>
 **<a name="Faction-Access-View"></a>2.25.1 Faction Access View**<br>
 *Usage:* `/f access view`<br>
 *Permissions:* `Leader`, `Officers`
 
-Views the access of a faction territory.
+Views the accesses on a faction territory chunk.
 
 **<a name="Faction-Access-Player"></a>2.25.2 Faction Access Player**<br>
 
 **Faction Access Player** = *`On and Off`*<br>
-*Usage:* `/f access player <player> <on/off/toggle><br>
+*Usage:* `/f access player <player> <on/off/toggle>`<br>
 *Permissions:* `Leader`
 
-Gives access to a player.<br>
+Gives access to a player on a faction territory chunk.<br>
 
 Putting "*`on`*" on the command will give them access regardless of the current access while "*`off`*" does the opposite meanwhile if not specifying if it is "*`on`*" or "*`off`*" will change the access from "*`on`*" to "*`off`*" or vice versa
 
+**<a name="Faction-Access-Faction"></a>2.25.3 Faction Access Faction**<br>
+
 **Faction Access Faction** = *`On and Off`*<br>
-*Usage:* `/f access faction <faction> <on/off/toggle><br>
+*Usage:* `/f access faction <faction> <on/off/toggle>`<br>
 *Permissions:* `Leader`
+
+Gives access to a faction on a faction territory chunk.<br>
 
 Putting "*`on`*" on the command will give them access regardless of the current access while "*`off`*" does the opposite meanwhile if not specifying if it is "*`on`*" or "*`off`*" will change the access from "*`on`*" to "*`off`*" or vice versa
