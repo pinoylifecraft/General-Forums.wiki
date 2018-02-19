@@ -333,7 +333,7 @@ Toggling Territory Titles "off" prevents you to see faction titles in the middle
 Shows the status of the faction you executed with the command.
 
 ### <a name="Faction-Claim"></a>2.23 Faction Claim<br>
-**<a name="Faction-Claim-Auto"></a>2.23.1 Faction Claim One**<br>
+**<a name="Faction-Claim-One"></a>2.23.1 Faction Claim One**<br>
 *Usage:* `/f claim one`<br>
 *Permissions:* `Leader`, `Officer`
 
