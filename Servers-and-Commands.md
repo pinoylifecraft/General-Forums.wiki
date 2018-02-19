@@ -7,10 +7,11 @@
 &nbsp;3.3 *`Unaffiliated`* - Only exclusive to players without a faction.<br>
 &nbsp;3.4 *`Leader`* - This rank has access to the command.<br>
 &nbsp;3.5 *`Officers`* - This rank has access to the command.
-4. *`Function`*<br>
+4. *`Functions`*<br>
 &nbsp;4.1 *`Primary Function`* - The first use for the command, assuming there's another one.<br>
 &nbsp;4.2 *`Secondary Function`* - The second use for the command, different way to execute the command, implying there's 
-a another way of using it.
+a another way of using it.<br>
+&nbsp;4.3 *`<on/off>`* - The assumed command has an on and off feature.
 
 ***
 
@@ -55,6 +56,12 @@ a another way of using it.
 &nbsp;**·** 2.23.3 [Faction Claim Fill](#Faction-Claim-Fill)<br>
 &nbsp;**·** 2.23.4 [Faction Claim Square](#Faction-Claim-Square)<br>
 &nbsp;**·** 2.23.5 [Faction Claim Circle](#Faction-Claim-Circle)<br>
+&nbsp;2.24 [Faction Unclaim](#Faction-Unclaim)<br>
+&nbsp;**·** 2.24.1 [Faction Unclaim One](#Faction-Unclaim-One)<br>
+&nbsp;**·** 2.24.2 [Faction Unclaim Auto](#Faction-Unclaim-Auto)<br>
+&nbsp;**·** 2.24.3 [Faction Unclaim Fill](#Faction-Unclaim-Fill)<br>
+&nbsp;**·** 2.24.4 [Faction Unclaim Square](#Faction-Unclaim-Square)<br>
+&nbsp;**·** 2.24.5 [Faction Unclaim Circle](#Faction-Unclaim-Circle)<br>
 
 ***
 # **<a name="Starting-Commands"></a>1. Starting Commands**
@@ -356,4 +363,37 @@ Claim by squares and the size of claims varies from the radius chosen.
 
 Claim by circles and the size of claims varies from the radius chosen.
 
-###
+### <a name="Faction-Unclaim"></a>2.24 Faction Unclaim<br>
+
+This is the counterpart of Faction Claim. To avoid confusion, just think of these commands as the opposite of Faction Claim, they basically do the same thing but only for the purpose of unclaiming.
+
+**<a name="Faction-Unclaim-One"></a>2.24.1 Faction Unclaim One**<br>
+*Usage:* `/f unclaim one`<br>
+*Permissions:* `Leader`, `Officers`
+
+Unclaims one chunk of wilderness.
+
+**<a name="Faction-Unclaim-Auto"></a>2.24.2 Faction Unclaim Auto**<br>
+*Usage:* `/f unclaim auto`<br>
+*Permissions:* `Leader`, `Officers`
+
+Auto unclaims a chunk of wilderness.
+
+**<a name="Faction-Unclaim-Fill"></a>2.24.3 Faction Unclaim Fill**<br>
+*Usage:* `/f unclaim fill`<br>
+*Permissions:* `Leader`, `Officers`
+
+Unclaims a group of connected territories, converting all of your territories in the space into Wilderness. It won't unclaim territories that are far away.
+
+
+**<a name="Faction-Unclaim-Square"></a>2.24.4 Faction Unclaim Square**<br>
+*Usage:* `/f unclaim square <radius=1>`<br>
+*Permissions:* `Leader`, `Officers`
+
+Unclaim by squares and the size of unclaims varies from the radius chosen.
+
+**<a name="Faction-Unclaim-Circle"></a>2.24.5 Faction Unclaim Circle**<br>
+*Usage:* `/f unclaim circle <radius=1>`<br>
+*Permissions:* `Leader`, `Officers`
+
+Unclaim by circles and the size of unclaims varies from the radius chosen.
